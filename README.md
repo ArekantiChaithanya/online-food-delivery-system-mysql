@@ -1,4 +1,4 @@
-# online-food-delivery-system using mysql
+# ONLINE FOOD DELIVERY SYSTEM USING MYSQL
 Online Food Delivery System using MySQL – Database Design, Joins, Subqueries, Triggers and Stored Procedures.
 # Project Overview
 This project focuses on designing and managing
